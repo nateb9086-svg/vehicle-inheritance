@@ -1,4 +1,14 @@
 package pluralsight.com;
 
-public class Moped {
+public class Moped extends LandVehicles {
+    String loud;
+
+
+
+
+
+
+
+
+
 }
